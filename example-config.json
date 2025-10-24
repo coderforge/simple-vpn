@@ -1,0 +1,10 @@
+{
+  "serverHost": "192.168.1.100",
+  "serverPort": 8080,
+  "tunInterface": "tun0",
+  "localIp": "10.0.0.1",
+  "remoteIp": "10.0.0.2",
+  "subnet": "10.0.0.0/24",
+  "debugMode": true,
+  "logLevel": "DEBUG"
+}
